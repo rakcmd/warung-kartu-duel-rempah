@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warung Kartu: Duel Rempah — Card Game</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #1c0b2e; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game { display: block; touch-action: none; max-width: 100vw; max-height: 100vh; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="480" aria-label="Warung Kartu Duel Rempah: duel kartu deck-building melawan 12 pemilik warung. Mainkan kartu Cabai, Kunyit, Daun, dan Asam, baca niat lawan, dan menangkan koin serta kartu baru."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
